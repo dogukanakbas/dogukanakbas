@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="436" viewBox="0 0 1000 436" role="img" aria-label="Terminal: whoami, focus areas and current status">
+  <title>root@akbas terminal</title>
+  <style>
+    text { font: 16px 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace; white-space: pre; }
+    .cursor { fill: #00ff9c; animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+        @keyframes l0 { 0%,3.75% { opacity:0 } 3.76%,96% { opacity:1 } 100% { opacity:0 } } .l0 { animation: l0 16.0s linear infinite; }
+    @keyframes t0 { 0%,3.75% { width:0 } 5.81%,100% { width:59.6px } } .t0 { animation: t0 16.0s steps(6, end) infinite; }
+    @keyframes l1 { 0%,8.00% { opacity:0 } 8.01%,96% { opacity:1 } 100% { opacity:0 } } .l1 { animation: l1 16.0s linear infinite; }
+    @keyframes l3 { 0%,9.37% { opacity:0 } 9.38%,96% { opacity:1 } 100% { opacity:0 } } .l3 { animation: l3 16.0s linear infinite; }
+    @keyframes t3 { 0%,9.37% { width:0 } 14.53%,100% { width:146.0px } } .t3 { animation: t3 16.0s steps(15, end) infinite; }
+    @keyframes l4 { 0%,16.72% { opacity:0 } 16.73%,96% { opacity:1 } 100% { opacity:0 } } .l4 { animation: l4 16.0s linear infinite; }
+    @keyframes l5 { 0%,18.09% { opacity:0 } 18.10%,96% { opacity:1 } 100% { opacity:0 } } .l5 { animation: l5 16.0s linear infinite; }
+    @keyframes l6 { 0%,19.47% { opacity:0 } 19.48%,96% { opacity:1 } 100% { opacity:0 } } .l6 { animation: l6 16.0s linear infinite; }
+    @keyframes l7 { 0%,20.84% { opacity:0 } 20.85%,96% { opacity:1 } 100% { opacity:0 } } .l7 { animation: l7 16.0s linear infinite; }
+    @keyframes l9 { 0%,22.22% { opacity:0 } 22.23%,96% { opacity:1 } 100% { opacity:0 } } .l9 { animation: l9 16.0s linear infinite; }
+    @keyframes t9 { 0%,22.22% { width:0 } 27.03%,100% { width:136.4px } } .t9 { animation: t9 16.0s steps(14, end) infinite; }
+    @keyframes l10 { 0%,29.22% { opacity:0 } 29.23%,96% { opacity:1 } 100% { opacity:0 } } .l10 { animation: l10 16.0s linear infinite; }
+    @keyframes l11 { 0%,30.59% { opacity:0 } 30.60%,96% { opacity:1 } 100% { opacity:0 } } .l11 { animation: l11 16.0s linear infinite; }
+    @keyframes l13 { 0%,31.97% { opacity:0 } 31.98%,96% { opacity:1 } 100% { opacity:0 } } .l13 { animation: l13 16.0s linear infinite; }
+  </style>
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="998" height="434" rx="12" fill="#05070d" stroke="#1d2a3d" stroke-width="2"/>
+  <path d="M1 13 a12 12 0 0 1 12 -12 H987 a12 12 0 0 1 12 12 V38 H1 Z" fill="#0d1422"/>
+  <circle cx="26" cy="20" r="6" fill="#ff5f57"/><circle cx="46" cy="20" r="6" fill="#febc2e"/><circle cx="66" cy="20" r="6" fill="#28c840"/>
+  <text x="500.0" y="25" text-anchor="middle" fill="#7d8aa3" style="font-size:13px">root@akbas: ~ — zsh — encrypted session</text>
+    <g class="l0"><text x="34" y="70"><tspan fill="#00ff9c">root@akbas</tspan><tspan fill="#7d8aa3">:</tspan><tspan fill="#00e5ff">~</tspan><tspan fill="#7d8aa3"># </tspan></text><clipPath id="c0"><rect class="t0" x="178.0" y="52" height="24" width="0"/></clipPath><text x="178.0" y="70" fill="#eafff5" clip-path="url(#c0)">whoami</text></g>
+  <text class="l1" x="34" y="94" fill="#c9d4e5">dogukan.akbas  // developer · Türkiye</text>
+  <g class="l3"><text x="34" y="142"><tspan fill="#00ff9c">root@akbas</tspan><tspan fill="#7d8aa3">:</tspan><tspan fill="#00e5ff">~</tspan><tspan fill="#7d8aa3"># </tspan></text><clipPath id="c3"><rect class="t3" x="178.0" y="124" height="24" width="0"/></clipPath><text x="178.0" y="142" fill="#eafff5" clip-path="url(#c3)">cat ./focus.txt</text></g>
+  <text class="l4" x="34" y="166" fill="#c9d4e5"><tspan fill="#00ff9c">[+]</tspan> attack-surface monitoring  <tspan fill="#3b4a63">──</tspan> subdomains · ports · TLS · DNS · leaks</text>
+  <text class="l5" x="34" y="190" fill="#c9d4e5"><tspan fill="#00ff9c">[+]</tspan> autonomous UAVs            <tspan fill="#3b4a63">──</tspan> ROS 2 · PX4 · NMPC · YOLOv8 · EKF</text>
+  <text class="l6" x="34" y="214" fill="#c9d4e5"><tspan fill="#00ff9c">[+]</tspan> industrial automation      <tspan fill="#3b4a63">──</tspan> SINAMICS · OPC UA · Modbus · PROFINET</text>
+  <text class="l7" x="34" y="238" fill="#c9d4e5"><tspan fill="#00ff9c">[+]</tspan> production systems         <tspan fill="#3b4a63">──</tspan> FastAPI · Django · Next.js · Expo</text>
+  <g class="l9"><text x="34" y="286"><tspan fill="#00ff9c">root@akbas</tspan><tspan fill="#7d8aa3">:</tspan><tspan fill="#00e5ff">~</tspan><tspan fill="#7d8aa3"># </tspan></text><clipPath id="c9"><rect class="t9" x="178.0" y="268" height="24" width="0"/></clipPath><text x="178.0" y="286" fill="#eafff5" clip-path="url(#c9)">./status --now</text></g>
+  <text class="l10" x="34" y="310" fill="#00ff9c"><tspan fill="#febc2e">[ RUN ]</tspan><tspan fill="#c9d4e5"> open-sourcing uav-mission-planner</tspan></text>
+  <text class="l11" x="34" y="334" fill="#00ff9c"><tspan fill="#febc2e">[ RUN ]</tspan><tspan fill="#c9d4e5"> contributing upstream to ROS 2 / PX4</tspan></text>
+  <g class="l13"><text x="34" y="382"><tspan fill="#00ff9c">root@akbas</tspan><tspan fill="#7d8aa3">:</tspan><tspan fill="#00e5ff">~</tspan><tspan fill="#7d8aa3"># </tspan></text><rect class="cursor" x="180.0" y="366" width="10" height="20"/></g>
+  <rect x="1" y="38" width="998" height="396" rx="12" fill="url(#scan)"/>
+</svg>
